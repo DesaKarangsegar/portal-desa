@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Desa Karangsegar - Portal Resmi Kecamatan Pebayuran</title>
+    <meta name="description" content="Website Resmi Desa Karangsegar, Kecamatan Pebayuran, Kabupaten Bekasi. Pusat informasi publik dan pelayanan surat online (SP2SE).">
+    <meta name="keywords" content="Desa Karangsegar, Karangsegar Pebayuran, Website Desa Karangsegar, SP2SE Karangsegar, KKN Karangsegar">
+    <meta name="author" content="Tim KKN UNSIKA">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+    
+    <style>
+        :root { --primary: #198754; --secondary: #212529; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .navbar { background-color: var(--secondary) !important; }
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?q=80&w=2000');
+            background-size: cover; background-position: center;
+            color: white; padding: 120px 0;
+        }
+        .btn-portal { background-color: var(--primary); color: white; border-radius: 50px; padding: 12px 30px; transition: 0.3s; border: none; }
+        .btn-portal:hover { background-color: #146c43; color: white; transform: translateY(-3px); box-shadow: 0 5px 15px rgba(0,0,0,0.2); }
+        .card-service { border: none; border-radius: 15px; transition: 0.3s; }
+        .card-service:hover { transform: translateY(-10px); box-shadow: 0 10px 20px rgba(0,0,0,0.1); }
+        #map-container { border-radius: 15px; overflow: hidden; height: 400px; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        footer { background-color: var(--secondary); color: rgba(255,255,255,0.7); }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#"><i class="bi bi-bank2 me-2"></i>KARANGSEGAR</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#beranda">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#profil">Profil</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#layanan">Layanan</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#kontak">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header id="beranda" class="hero-section text-center">
+        <div class="container">
+            <h1 class="display-3 fw-bold mb-3">Portal Resmi Desa Karangsegar</h1>
+            <p class="lead mb-4">Kecamatan Pebayuran, Kabupaten Bekasi. Mewujudkan Pelayanan Publik yang Transparan & Modern.</p>
+            <div class="d-flex justify-content-center gap-3">
+                <a href="#layanan" class="btn btn-portal btn-lg shadow">Pelayanan Online</a>
+                <a href="#profil" class="btn btn-outline-light btn-lg rounded-pill px-4">Tentang Desa</a>
+            </div>
+        </div>
+    </header>
+
+    <section id="profil" class="py-5">
+        <div class="container py-4">
+            <div class="row align-items-center">
+                <div class="col-md-5 mb-4 mb-md-0">
+                    <img src="https://via.placeholder.com/400x500?text=Foto+Kepala+Desa" class="img-fluid rounded-4 shadow" alt="Kepala Desa">
+                </div>
+                <div class="col-md-7">
+                    <h6 class="text-success fw-bold">PROFIL DESA</h6>
+                    <h2 class="fw-bold mb-3">Sambutan Kepala Desa</h2>
+                    <p class="text-muted mb-4">"Assalamu’alaikum Warahmatullahi Wabarakatuh. Melalui website portal resmi ini, kami berupaya memberikan kemudahan bagi warga Karangsegar dalam mengakses layanan administratif dan informasi desa secara real-time. Ini adalah langkah nyata kami dalam transformasi digital desa."</p>
+                    <div class="p-3 bg-light border-start border-success border-4 rounded">
+                        <h5 class="mb-0 fw-bold">- [Nama Kepala Desa] -</h5>
+                        <small class="text-muted">Kepala Desa Karangsegar</small>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="layanan" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Layanan Masyarakat</h2>
+                <p class="text-muted">Akses pelayanan surat menyurat secara mandiri melalui sistem SP2SE</p>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-8 text-center">
+                    <div class="card card-service p-5 shadow-sm border-0">
+                        <i class="bi bi-shield-check display-1 text-success mb-3"></i>
+                        <h3>Sistem Pelayanan Surat Online</h3>
+                        <p class="text-muted mb-4">Layanan mandiri pembuatan surat keterangan usaha, domisili, dan lainnya tanpa harus mengantre lama.</p>
+                        <a href="https://sp2se.karangsegar.com/" target="_blank" class="btn btn-portal btn-lg">
+                           <i class="bi bi-box-arrow-in-right me-2"></i> Masuk Pelayanan (SP2SE)
+                        </a>
+                        <div class="mt-4 secure-badge small text-secondary">
+                            <i class="bi bi-lock-fill"></i> Koneksi Terenkripsi & Aman dari SQL Injection
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="kontak" class="py-5">
+        <div class="container py-4">
+            <div class="row">
+                <div class="col-md-5 mb-4">
+                    <h2 class="fw-bold mb-4">Hubungi Kami</h2>
+                    <div class="d-flex mb-3">
+                        <i class="bi bi-geo-alt-fill text-success fs-4 me-3"></i>
+                        <p class="mb-0">Kantor Desa Karangsegar, Kec. Pebayuran, Kabupaten Bekasi, Jawa Barat.</p>
+                    </div>
+                    <div class="d-flex mb-3">
+                        <i class="bi bi-envelope-fill text-success fs-4 me-3"></i>
+                        <p class="mb-0">desakarangsegar.official@gmail.com</p>
+                    </div>
+                    <div class="d-flex mb-3">
+                        <i class="bi bi-telephone-fill text-success fs-4 me-3"></i>
+                        <p class="mb-0">(021) 12345678</p>
+                    </div>
+                </div>
+                <div class="col-md-7">
+                    <div id="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15867.757041539213!2d107.2413554!3d-6.1388484!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6a6279f16d1205%3A0xc39529944062140b!2sKarangsegar%2C%20Pebayuran%2C%20Bekasi%20Regency%2C%20West%20Java!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid" 
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-5 text-center">
+        <div class="container">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/b/b1/Logo_Kabupaten_Bekasi.png" style="height: 50px;" class="mb-3" alt="Logo Bekasi">
+            <h5 class="text-white">Pemerintah Desa Karangsegar</h5>
+            <p class="small mb-4">Kecamatan Pebayuran, Kabupaten Bekasi, Jawa Barat.</p>
+            <hr class="w-25 mx-auto border-light">
+            <p class="small mb-0 mt-4">&copy; 2025 Portal Resmi Desa Karangsegar. <br> Developed with <i class="bi bi-heart-fill text-danger"></i> by Tim KKN UNSIKA.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
